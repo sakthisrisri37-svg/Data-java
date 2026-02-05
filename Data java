@@ -1,0 +1,19 @@
+public class SensorSwap {
+    public static void main(String[] args) {
+        int sensor1 = 25;
+        int sensor2 = 40;
+
+        System.out.println("Before exchange:");
+        System.out.println("Sensor1 = " + sensor1);
+        System.out.println("Sensor2 = " + sensor2);
+
+        // Swap using XOR
+        sensor1 = sensor1 ^ sensor2;
+        sensor2 = sensor1 ^ sensor2;
+        sensor1 = sensor1 ^ sensor2;
+
+        System.out.println("After exchange:");
+        System.out.println("Sensor1 = " + sensor1);
+        System.out.println("Sensor2 = " + sensor2);
+    }
+}
